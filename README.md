@@ -1,4 +1,4 @@
-\<h1 align="center">LeetCode SQL 50 - Solutions and Notes</h1>
+<h1 align="center">LeetCode SQL 50 - Solutions and Notes</h1>
 
 <p align="center">
   A day-by-day record of solving the LeetCode SQL 50 study plan in MySQL,<br>
@@ -8,7 +8,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Language-MySQL-blue?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/Platform-LeetCode-orange?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode">
-  <img src="https://img.shields.io/badge/Progress-31%2F50-brightgreen?style=for-the-badge" alt="Progress 31/50">
+  <img src="https://img.shields.io/badge/Progress-32%2F50-brightgreen?style=for-the-badge" alt="Progress 32/50">
   <img src="https://img.shields.io/badge/Status-In%20Progress-yellow?style=for-the-badge" alt="Status">
 </p>
 
@@ -56,7 +56,7 @@ Every problem includes:
 
 ## Progress Overview
 
-**Overall: 31 of 50 problems solved (62%)**
+**Overall: 32 of 50 problems solved (64%)**
 
 | Category | Solved | Total | Progress | Status |
 |:---|:---:|:---:|:---|:---:|
@@ -64,7 +64,7 @@ Every problem includes:
 | 02. Basic Joins | 9 | 9 | `██████████` | Complete |
 | 03. Basic Aggregate Functions | 8 | 8 | `██████████` | Complete |
 | 04. Sorting and Grouping | 7 | 7 | `██████████` | Complete |
-| 05. Advanced Select and Joins | 2 | 7 | `███░░░░░░░` | In progress |
+| 05. Advanced Select and Joins | 3 | 7 | `████░░░░░░` | In progress |
 | 06. Subqueries | 0 | 7 | `░░░░░░░░░░` | Not started |
 | 07. Advanced String Functions / Regex / Clause | 0 | 7 | `░░░░░░░░░░` | Not started |
 
@@ -72,11 +72,11 @@ Every problem includes:
 
 | Difficulty | Solved | Total |
 |:---|:---:|:---:|
-| Easy | 24 | 32 |
+| Easy | 25 | 32 |
 | Medium | 7 | 17 |
 | Hard | 0 | 1 |
 
-**Next problem:** 610. Triangle Judgement
+**Next problem:** 180. Consecutive Numbers
 
 ---
 
@@ -115,6 +115,7 @@ Every problem includes:
 | 29 | 1045. Customers Who Bought All Products | Medium | Sorting and Grouping | [View](./Day29/day29.md) |
 | 30 | 1731. The Number of Employees Which Report to Each Employee | Easy | Advanced Select and Joins | [View](./Day30/day30.md) |
 | 31 | 1789. Primary Department for Each Employee | Easy | Advanced Select and Joins | [View](./Day31/day31.md) |
+| 32 | 610. Triangle Judgement | Easy | Advanced Select and Joins | [View](./Day32/day32.md) |
 
 ---
 
@@ -128,6 +129,7 @@ Every problem includes:
 | Rates and percentages | [1934](./Day14/day14.md), [1633](./Day18/day18.md), [1211](./Day19/day19.md) |
 | First event per group | [1070](./Day25/day25.md), [1174](./Day21/day21.md), [550](./Day22/day22.md) |
 | Filtering groups | [596](./Day26/day26.md), [1045](./Day29/day29.md), [1789](./Day31/day31.md) |
+| Conditional columns | [610](./Day32/day32.md) |
 | Counting unique values | [2356](./Day23/day23.md), [1141](./Day24/day24.md), [1045](./Day29/day29.md) |
 
 ---
@@ -174,7 +176,7 @@ Every problem includes:
 ### 05. Advanced Select and Joins
 - [x] 1731. The Number of Employees Which Report to Each Employee
 - [x] 1789. Primary Department for Each Employee
-- [ ] 610. Triangle Judgement
+- [x] 610. Triangle Judgement
 - [ ] 180. Consecutive Numbers
 - [ ] 1164. Product Price at a Given Date
 - [ ] 1204. Last Person to Fit in the Bus
@@ -231,7 +233,9 @@ LeetCode-SQL-50-Solutions/
 |-- Day30/
 |   |-- day30.md
 |-- Day31/
-    |-- day31.md
+|   |-- day31.md
+|-- Day32/
+    |-- day32.md
 ```
 
 ---
@@ -252,6 +256,7 @@ LeetCode-SQL-50-Solutions/
 | Subqueries in `HAVING` (compare a group with a total) | Sorting and Grouping |
 | `NULL` handling with aggregates | Sorting and Grouping |
 | Subqueries in `WHERE` with `IN` | Advanced Select and Joins |
+| `CASE` (if-else inside a query) | Advanced Select and Joins |
 
 SQL logical execution order, used throughout the notes:
 
