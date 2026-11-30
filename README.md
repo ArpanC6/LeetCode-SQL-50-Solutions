@@ -8,7 +8,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Language-MySQL-blue?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/Platform-LeetCode-orange?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode">
-  <img src="https://img.shields.io/badge/Progress-32%2F50-brightgreen?style=for-the-badge" alt="Progress 32/50">
+  <img src="https://img.shields.io/badge/Progress-33%2F50-brightgreen?style=for-the-badge" alt="Progress 33/50">
   <img src="https://img.shields.io/badge/Status-In%20Progress-yellow?style=for-the-badge" alt="Status">
 </p>
 
@@ -56,7 +56,7 @@ Every problem includes:
 
 ## Progress Overview
 
-**Overall: 32 of 50 problems solved (64%)**
+**Overall: 33 of 50 problems solved (66%)**
 
 | Category | Solved | Total | Progress | Status |
 |:---|:---:|:---:|:---|:---:|
@@ -64,7 +64,7 @@ Every problem includes:
 | 02. Basic Joins | 9 | 9 | `██████████` | Complete |
 | 03. Basic Aggregate Functions | 8 | 8 | `██████████` | Complete |
 | 04. Sorting and Grouping | 7 | 7 | `██████████` | Complete |
-| 05. Advanced Select and Joins | 3 | 7 | `████░░░░░░` | In progress |
+| 05. Advanced Select and Joins | 4 | 7 | `██████░░░░` | In progress |
 | 06. Subqueries | 0 | 7 | `░░░░░░░░░░` | Not started |
 | 07. Advanced String Functions / Regex / Clause | 0 | 7 | `░░░░░░░░░░` | Not started |
 
@@ -73,10 +73,10 @@ Every problem includes:
 | Difficulty | Solved | Total |
 |:---|:---:|:---:|
 | Easy | 25 | 32 |
-| Medium | 7 | 17 |
+| Medium | 8 | 17 |
 | Hard | 0 | 1 |
 
-**Next problem:** 180. Consecutive Numbers
+**Next problem:** 1164. Product Price at a Given Date
 
 ---
 
@@ -116,6 +116,7 @@ Every problem includes:
 | 30 | 1731. The Number of Employees Which Report to Each Employee | Easy | Advanced Select and Joins | [View](./Day30/day30.md) |
 | 31 | 1789. Primary Department for Each Employee | Easy | Advanced Select and Joins | [View](./Day31/day31.md) |
 | 32 | 610. Triangle Judgement | Easy | Advanced Select and Joins | [View](./Day32/day32.md) |
+| 33 | 180. Consecutive Numbers | Medium | Advanced Select and Joins | [View](./Day33/day33.md) |
 
 ---
 
@@ -123,7 +124,7 @@ Every problem includes:
 
 | Pattern | Practice with |
 |:---|:---|
-| Self join | [197](./Day9/day9.md), [570](./Day13/day13.md), [1731](./Day30/day30.md) |
+| Self join | [197](./Day9/day9.md), [570](./Day13/day13.md), [1731](./Day30/day30.md), [180](./Day33/day33.md) |
 | Finding missing matches | [1581](./Day8/day8.md), [577](./Day11/day11.md) |
 | Keeping every combination | [1280](./Day12/day12.md) |
 | Rates and percentages | [1934](./Day14/day14.md), [1633](./Day18/day18.md), [1211](./Day19/day19.md) |
@@ -177,7 +178,7 @@ Every problem includes:
 - [x] 1731. The Number of Employees Which Report to Each Employee
 - [x] 1789. Primary Department for Each Employee
 - [x] 610. Triangle Judgement
-- [ ] 180. Consecutive Numbers
+- [x] 180. Consecutive Numbers
 - [ ] 1164. Product Price at a Given Date
 - [ ] 1204. Last Person to Fit in the Bus
 - [ ] 1907. Count Salary Categories
@@ -235,7 +236,9 @@ LeetCode-SQL-50-Solutions/
 |-- Day31/
 |   |-- day31.md
 |-- Day32/
-    |-- day32.md
+|   |-- day32.md
+|-- Day33/
+    |-- day33.md
 ```
 
 ---
@@ -251,7 +254,7 @@ LeetCode-SQL-50-Solutions/
 | `ROUND` | Basic Aggregate Functions, Advanced Select and Joins |
 | `COUNT(DISTINCT ...)` | Sorting and Grouping |
 | `HAVING` (filtering after grouping) | Sorting and Grouping, Advanced Select and Joins |
-| `ORDER BY`, `DISTINCT` | Sorting and Grouping |
+| `ORDER BY`, `DISTINCT` | Sorting and Grouping, Advanced Select and Joins |
 | Subqueries in `FROM` (derived tables) | Sorting and Grouping |
 | Subqueries in `HAVING` (compare a group with a total) | Sorting and Grouping |
 | `NULL` handling with aggregates | Sorting and Grouping |
