@@ -8,7 +8,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Language-MySQL-blue?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/Platform-LeetCode-orange?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode">
-  <img src="https://img.shields.io/badge/Progress-33%2F50-brightgreen?style=for-the-badge" alt="Progress 33/50">
+  <img src="https://img.shields.io/badge/Progress-34%2F50-brightgreen?style=for-the-badge" alt="Progress 34/50">
   <img src="https://img.shields.io/badge/Status-In%20Progress-yellow?style=for-the-badge" alt="Status">
 </p>
 
@@ -56,7 +56,7 @@ Every problem includes:
 
 ## Progress Overview
 
-**Overall: 33 of 50 problems solved (66%)**
+**Overall: 34 of 50 problems solved (68%)**
 
 | Category | Solved | Total | Progress | Status |
 |:---|:---:|:---:|:---|:---:|
@@ -64,7 +64,7 @@ Every problem includes:
 | 02. Basic Joins | 9 | 9 | `██████████` | Complete |
 | 03. Basic Aggregate Functions | 8 | 8 | `██████████` | Complete |
 | 04. Sorting and Grouping | 7 | 7 | `██████████` | Complete |
-| 05. Advanced Select and Joins | 4 | 7 | `██████░░░░` | In progress |
+| 05. Advanced Select and Joins | 5 | 7 | `███████░░░` | In progress |
 | 06. Subqueries | 0 | 7 | `░░░░░░░░░░` | Not started |
 | 07. Advanced String Functions / Regex / Clause | 0 | 7 | `░░░░░░░░░░` | Not started |
 
@@ -73,10 +73,10 @@ Every problem includes:
 | Difficulty | Solved | Total |
 |:---|:---:|:---:|
 | Easy | 25 | 32 |
-| Medium | 8 | 17 |
+| Medium | 9 | 17 |
 | Hard | 0 | 1 |
 
-**Next problem:** 1164. Product Price at a Given Date
+**Next problem:** 1204. Last Person to Fit in the Bus
 
 ---
 
@@ -117,6 +117,7 @@ Every problem includes:
 | 31 | 1789. Primary Department for Each Employee | Easy | Advanced Select and Joins | [View](./Day31/day31.md) |
 | 32 | 610. Triangle Judgement | Easy | Advanced Select and Joins | [View](./Day32/day32.md) |
 | 33 | 180. Consecutive Numbers | Medium | Advanced Select and Joins | [View](./Day33/day33.md) |
+| 34 | 1164. Product Price at a Given Date | Medium | Advanced Select and Joins | [View](./Day34/day34.md) |
 
 ---
 
@@ -129,6 +130,7 @@ Every problem includes:
 | Keeping every combination | [1280](./Day12/day12.md) |
 | Rates and percentages | [1934](./Day14/day14.md), [1633](./Day18/day18.md), [1211](./Day19/day19.md) |
 | First event per group | [1070](./Day25/day25.md), [1174](./Day21/day21.md), [550](./Day22/day22.md) |
+| Latest value as of a date | [1164](./Day34/day34.md) |
 | Filtering groups | [596](./Day26/day26.md), [1045](./Day29/day29.md), [1789](./Day31/day31.md) |
 | Conditional columns | [610](./Day32/day32.md) |
 | Counting unique values | [2356](./Day23/day23.md), [1141](./Day24/day24.md), [1045](./Day29/day29.md) |
@@ -179,7 +181,7 @@ Every problem includes:
 - [x] 1789. Primary Department for Each Employee
 - [x] 610. Triangle Judgement
 - [x] 180. Consecutive Numbers
-- [ ] 1164. Product Price at a Given Date
+- [x] 1164. Product Price at a Given Date
 - [ ] 1204. Last Person to Fit in the Bus
 - [ ] 1907. Count Salary Categories
 
@@ -231,14 +233,14 @@ LeetCode-SQL-50-Solutions/
 |-- Day2/
 |   |-- day2.md
 |-- ...
-|-- Day30/
-|   |-- day30.md
 |-- Day31/
 |   |-- day31.md
 |-- Day32/
 |   |-- day32.md
 |-- Day33/
-    |-- day33.md
+|   |-- day33.md
+|-- Day34/
+    |-- day34.md
 ```
 
 ---
@@ -255,11 +257,12 @@ LeetCode-SQL-50-Solutions/
 | `COUNT(DISTINCT ...)` | Sorting and Grouping |
 | `HAVING` (filtering after grouping) | Sorting and Grouping, Advanced Select and Joins |
 | `ORDER BY`, `DISTINCT` | Sorting and Grouping, Advanced Select and Joins |
-| Subqueries in `FROM` (derived tables) | Sorting and Grouping |
+| Subqueries in `FROM` (derived tables) | Sorting and Grouping, Advanced Select and Joins |
 | Subqueries in `HAVING` (compare a group with a total) | Sorting and Grouping |
 | `NULL` handling with aggregates | Sorting and Grouping |
 | Subqueries in `WHERE` with `IN` | Advanced Select and Joins |
 | `CASE` (if-else inside a query) | Advanced Select and Joins |
+| `UNION` (stack two result sets) | Advanced Select and Joins |
 
 SQL logical execution order, used throughout the notes:
 
