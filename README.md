@@ -8,7 +8,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Language-MySQL-blue?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/Platform-LeetCode-orange?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode">
-  <img src="https://img.shields.io/badge/Progress-35%2F50-brightgreen?style=for-the-badge" alt="Progress 35/50">
+  <img src="https://img.shields.io/badge/Progress-36%2F50-brightgreen?style=for-the-badge" alt="Progress 36/50">
   <img src="https://img.shields.io/badge/Status-In%20Progress-yellow?style=for-the-badge" alt="Status">
 </p>
 
@@ -56,7 +56,7 @@ Every problem includes:
 
 ## Progress Overview
 
-**Overall: 35 of 50 problems solved (70%)**
+**Overall: 36 of 50 problems solved (72%)**
 
 | Category | Solved | Total | Progress | Status |
 |:---|:---:|:---:|:---|:---:|
@@ -64,7 +64,7 @@ Every problem includes:
 | 02. Basic Joins | 9 | 9 | `██████████` | Complete |
 | 03. Basic Aggregate Functions | 8 | 8 | `██████████` | Complete |
 | 04. Sorting and Grouping | 7 | 7 | `██████████` | Complete |
-| 05. Advanced Select and Joins | 6 | 7 | `█████████░` | In progress |
+| 05. Advanced Select and Joins | 7 | 7 | `██████████` | Complete |
 | 06. Subqueries | 0 | 7 | `░░░░░░░░░░` | Not started |
 | 07. Advanced String Functions / Regex / Clause | 0 | 7 | `░░░░░░░░░░` | Not started |
 
@@ -73,10 +73,10 @@ Every problem includes:
 | Difficulty | Solved | Total |
 |:---|:---:|:---:|
 | Easy | 25 | 32 |
-| Medium | 10 | 17 |
+| Medium | 11 | 17 |
 | Hard | 0 | 1 |
 
-**Next problem:** 1907. Count Salary Categories
+**Next problem:** 1978. Employees Whose Manager Left the Company
 
 ---
 
@@ -119,6 +119,7 @@ Every problem includes:
 | 33 | 180. Consecutive Numbers | Medium | Advanced Select and Joins | [View](./Day33/day33.md) |
 | 34 | 1164. Product Price at a Given Date | Medium | Advanced Select and Joins | [View](./Day34/day34.md) |
 | 35 | 1204. Last Person to Fit in the Bus | Medium | Advanced Select and Joins | [View](./Day35/day35.md) |
+| 36 | 1907. Count Salary Categories | Medium | Advanced Select and Joins | [View](./Day36/day36.md) |
 
 ---
 
@@ -133,6 +134,7 @@ Every problem includes:
 | First event per group | [1070](./Day25/day25.md), [1174](./Day21/day21.md), [550](./Day22/day22.md) |
 | Latest value as of a date | [1164](./Day34/day34.md) |
 | Running total with a limit | [1204](./Day35/day35.md) |
+| Fixed categories with zero counts | [1907](./Day36/day36.md) |
 | Filtering groups | [596](./Day26/day26.md), [1045](./Day29/day29.md), [1789](./Day31/day31.md) |
 | Conditional columns | [610](./Day32/day32.md) |
 | Counting unique values | [2356](./Day23/day23.md), [1141](./Day24/day24.md), [1045](./Day29/day29.md) |
@@ -185,7 +187,7 @@ Every problem includes:
 - [x] 180. Consecutive Numbers
 - [x] 1164. Product Price at a Given Date
 - [x] 1204. Last Person to Fit in the Bus
-- [ ] 1907. Count Salary Categories
+- [x] 1907. Count Salary Categories
 
 ### 06. Subqueries
 - [ ] 1978. Employees Whose Manager Left the Company
@@ -235,8 +237,6 @@ LeetCode-SQL-50-Solutions/
 |-- Day2/
 |   |-- day2.md
 |-- ...
-|-- Day31/
-|   |-- day31.md
 |-- Day32/
 |   |-- day32.md
 |-- Day33/
@@ -244,7 +244,9 @@ LeetCode-SQL-50-Solutions/
 |-- Day34/
 |   |-- day34.md
 |-- Day35/
-    |-- day35.md
+|   |-- day35.md
+|-- Day36/
+    |-- day36.md
 ```
 
 ---
@@ -268,6 +270,8 @@ LeetCode-SQL-50-Solutions/
 | Subqueries in `WHERE` with `IN` | Advanced Select and Joins |
 | `CASE` (if-else inside a query) | Advanced Select and Joins |
 | `UNION` (stack two result sets) | Advanced Select and Joins |
+| `UNION ALL` with fixed labels (keep empty categories with `COUNT(*)` = 0) | Advanced Select and Joins |
+| `BETWEEN` (inclusive range) | Advanced Select and Joins |
 | Window function `SUM() OVER` (running total) | Advanced Select and Joins |
 
 SQL logical execution order, used throughout the notes:
