@@ -8,7 +8,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Language-MySQL-blue?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/Platform-LeetCode-orange?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode">
-  <img src="https://img.shields.io/badge/Progress-36%2F50-brightgreen?style=for-the-badge" alt="Progress 36/50">
+  <img src="https://img.shields.io/badge/Progress-37%2F50-brightgreen?style=for-the-badge" alt="Progress 37/50">
   <img src="https://img.shields.io/badge/Status-In%20Progress-yellow?style=for-the-badge" alt="Status">
 </p>
 
@@ -56,7 +56,7 @@ Every problem includes:
 
 ## Progress Overview
 
-**Overall: 36 of 50 problems solved (72%)**
+**Overall: 37 of 50 problems solved (74%)**
 
 | Category | Solved | Total | Progress | Status |
 |:---|:---:|:---:|:---|:---:|
@@ -65,18 +65,18 @@ Every problem includes:
 | 03. Basic Aggregate Functions | 8 | 8 | `██████████` | Complete |
 | 04. Sorting and Grouping | 7 | 7 | `██████████` | Complete |
 | 05. Advanced Select and Joins | 7 | 7 | `██████████` | Complete |
-| 06. Subqueries | 0 | 7 | `░░░░░░░░░░` | Not started |
+| 06. Subqueries | 1 | 7 | `█░░░░░░░░░` | In progress |
 | 07. Advanced String Functions / Regex / Clause | 0 | 7 | `░░░░░░░░░░` | Not started |
 
 **By difficulty**
 
 | Difficulty | Solved | Total |
 |:---|:---:|:---:|
-| Easy | 25 | 32 |
+| Easy | 26 | 32 |
 | Medium | 11 | 17 |
 | Hard | 0 | 1 |
 
-**Next problem:** 1978. Employees Whose Manager Left the Company
+**Next problem:** 626. Exchange Seats
 
 ---
 
@@ -120,6 +120,7 @@ Every problem includes:
 | 34 | 1164. Product Price at a Given Date | Medium | Advanced Select and Joins | [View](./Day34/day34.md) |
 | 35 | 1204. Last Person to Fit in the Bus | Medium | Advanced Select and Joins | [View](./Day35/day35.md) |
 | 36 | 1907. Count Salary Categories | Medium | Advanced Select and Joins | [View](./Day36/day36.md) |
+| 37 | 1978. Employees Whose Manager Left the Company | Easy | Subqueries | [View](./Day37/day37.md) |
 
 ---
 
@@ -128,7 +129,7 @@ Every problem includes:
 | Pattern | Practice with |
 |:---|:---|
 | Self join | [197](./Day9/day9.md), [570](./Day13/day13.md), [1731](./Day30/day30.md), [180](./Day33/day33.md) |
-| Finding missing matches | [1581](./Day8/day8.md), [577](./Day11/day11.md) |
+| Finding missing matches | [1581](./Day8/day8.md), [577](./Day11/day11.md), [1978](./Day37/day37.md) |
 | Keeping every combination | [1280](./Day12/day12.md) |
 | Rates and percentages | [1934](./Day14/day14.md), [1633](./Day18/day18.md), [1211](./Day19/day19.md) |
 | First event per group | [1070](./Day25/day25.md), [1174](./Day21/day21.md), [550](./Day22/day22.md) |
@@ -190,7 +191,7 @@ Every problem includes:
 - [x] 1907. Count Salary Categories
 
 ### 06. Subqueries
-- [ ] 1978. Employees Whose Manager Left the Company
+- [x] 1978. Employees Whose Manager Left the Company
 - [ ] 626. Exchange Seats
 - [ ] 1341. Movie Rating
 - [ ] 1321. Restaurant Growth
@@ -246,7 +247,9 @@ LeetCode-SQL-50-Solutions/
 |-- Day35/
 |   |-- day35.md
 |-- Day36/
-    |-- day36.md
+|   |-- day36.md
+|-- Day37/
+    |-- day37.md
 ```
 
 ---
@@ -262,12 +265,13 @@ LeetCode-SQL-50-Solutions/
 | `ROUND` | Basic Aggregate Functions, Advanced Select and Joins |
 | `COUNT(DISTINCT ...)` | Sorting and Grouping |
 | `HAVING` (filtering after grouping) | Sorting and Grouping, Advanced Select and Joins |
-| `ORDER BY`, `DISTINCT` | Sorting and Grouping, Advanced Select and Joins |
+| `ORDER BY`, `DISTINCT` | Sorting and Grouping, Advanced Select and Joins, Subqueries |
 | `LIMIT` (keep the top rows) | Advanced Select and Joins |
 | Subqueries in `FROM` (derived tables) | Sorting and Grouping, Advanced Select and Joins |
 | Subqueries in `HAVING` (compare a group with a total) | Sorting and Grouping |
 | `NULL` handling with aggregates | Sorting and Grouping |
 | Subqueries in `WHERE` with `IN` | Advanced Select and Joins |
+| Subqueries in `WHERE` with `NOT IN` (find missing values) | Subqueries |
 | `CASE` (if-else inside a query) | Advanced Select and Joins |
 | `UNION` (stack two result sets) | Advanced Select and Joins |
 | `UNION ALL` with fixed labels (keep empty categories with `COUNT(*)` = 0) | Advanced Select and Joins |
