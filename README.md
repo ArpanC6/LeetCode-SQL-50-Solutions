@@ -8,7 +8,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Language-MySQL-blue?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/Platform-LeetCode-orange?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode">
-  <img src="https://img.shields.io/badge/Progress-37%2F50-brightgreen?style=for-the-badge" alt="Progress 37/50">
+  <img src="https://img.shields.io/badge/Progress-38%2F50-brightgreen?style=for-the-badge" alt="Progress 38/50">
   <img src="https://img.shields.io/badge/Status-In%20Progress-yellow?style=for-the-badge" alt="Status">
 </p>
 
@@ -56,7 +56,7 @@ Every problem includes:
 
 ## Progress Overview
 
-**Overall: 37 of 50 problems solved (74%)**
+**Overall: 38 of 50 problems solved (76%)**
 
 | Category | Solved | Total | Progress | Status |
 |:---|:---:|:---:|:---|:---:|
@@ -65,7 +65,7 @@ Every problem includes:
 | 03. Basic Aggregate Functions | 8 | 8 | `██████████` | Complete |
 | 04. Sorting and Grouping | 7 | 7 | `██████████` | Complete |
 | 05. Advanced Select and Joins | 7 | 7 | `██████████` | Complete |
-| 06. Subqueries | 1 | 7 | `█░░░░░░░░░` | In progress |
+| 06. Subqueries | 2 | 7 | `███░░░░░░░` | In progress |
 | 07. Advanced String Functions / Regex / Clause | 0 | 7 | `░░░░░░░░░░` | Not started |
 
 **By difficulty**
@@ -73,10 +73,10 @@ Every problem includes:
 | Difficulty | Solved | Total |
 |:---|:---:|:---:|
 | Easy | 26 | 32 |
-| Medium | 11 | 17 |
+| Medium | 12 | 17 |
 | Hard | 0 | 1 |
 
-**Next problem:** 626. Exchange Seats
+**Next problem:** 1341. Movie Rating
 
 ---
 
@@ -121,6 +121,7 @@ Every problem includes:
 | 35 | 1204. Last Person to Fit in the Bus | Medium | Advanced Select and Joins | [View](./Day35/day35.md) |
 | 36 | 1907. Count Salary Categories | Medium | Advanced Select and Joins | [View](./Day36/day36.md) |
 | 37 | 1978. Employees Whose Manager Left the Company | Easy | Subqueries | [View](./Day37/day37.md) |
+| 38 | 626. Exchange Seats | Medium | Subqueries | [View](./Day38/day38.md) |
 
 ---
 
@@ -137,7 +138,8 @@ Every problem includes:
 | Running total with a limit | [1204](./Day35/day35.md) |
 | Fixed categories with zero counts | [1907](./Day36/day36.md) |
 | Filtering groups | [596](./Day26/day26.md), [1045](./Day29/day29.md), [1789](./Day31/day31.md) |
-| Conditional columns | [610](./Day32/day32.md) |
+| Conditional columns | [610](./Day32/day32.md), [626](./Day38/day38.md) |
+| Swapping neighbouring rows | [626](./Day38/day38.md) |
 | Counting unique values | [2356](./Day23/day23.md), [1141](./Day24/day24.md), [1045](./Day29/day29.md) |
 
 ---
@@ -192,7 +194,7 @@ Every problem includes:
 
 ### 06. Subqueries
 - [x] 1978. Employees Whose Manager Left the Company
-- [ ] 626. Exchange Seats
+- [x] 626. Exchange Seats
 - [ ] 1341. Movie Rating
 - [ ] 1321. Restaurant Growth
 - [ ] 602. Friend Requests II: Who Has the Most Friends
@@ -238,8 +240,6 @@ LeetCode-SQL-50-Solutions/
 |-- Day2/
 |   |-- day2.md
 |-- ...
-|-- Day32/
-|   |-- day32.md
 |-- Day33/
 |   |-- day33.md
 |-- Day34/
@@ -249,7 +249,9 @@ LeetCode-SQL-50-Solutions/
 |-- Day36/
 |   |-- day36.md
 |-- Day37/
-    |-- day37.md
+|   |-- day37.md
+|-- Day38/
+    |-- day38.md
 ```
 
 ---
@@ -272,7 +274,9 @@ LeetCode-SQL-50-Solutions/
 | `NULL` handling with aggregates | Sorting and Grouping |
 | Subqueries in `WHERE` with `IN` | Advanced Select and Joins |
 | Subqueries in `WHERE` with `NOT IN` (find missing values) | Subqueries |
-| `CASE` (if-else inside a query) | Advanced Select and Joins |
+| Subqueries inside `CASE` (compare a row with a total) | Subqueries |
+| `CASE` (if-else inside a query) | Advanced Select and Joins, Subqueries |
+| Modulo `%` (odd or even check) | Subqueries |
 | `UNION` (stack two result sets) | Advanced Select and Joins |
 | `UNION ALL` with fixed labels (keep empty categories with `COUNT(*)` = 0) | Advanced Select and Joins |
 | `BETWEEN` (inclusive range) | Advanced Select and Joins |
