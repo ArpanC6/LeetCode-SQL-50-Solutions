@@ -8,7 +8,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Language-MySQL-blue?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/Platform-LeetCode-orange?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode">
-  <img src="https://img.shields.io/badge/Progress-39%2F50-brightgreen?style=for-the-badge" alt="Progress 39/50">
+  <img src="https://img.shields.io/badge/Progress-40%2F50-brightgreen?style=for-the-badge" alt="Progress 40/50">
   <img src="https://img.shields.io/badge/Status-In%20Progress-yellow?style=for-the-badge" alt="Status">
 </p>
 
@@ -56,7 +56,7 @@ Every problem includes:
 
 ## Progress Overview
 
-**Overall: 39 of 50 problems solved (78%)**
+**Overall: 40 of 50 problems solved (80%)**
 
 | Category | Solved | Total | Progress | Status |
 |:---|:---:|:---:|:---|:---:|
@@ -65,7 +65,7 @@ Every problem includes:
 | 03. Basic Aggregate Functions | 8 | 8 | `██████████` | Complete |
 | 04. Sorting and Grouping | 7 | 7 | `██████████` | Complete |
 | 05. Advanced Select and Joins | 7 | 7 | `██████████` | Complete |
-| 06. Subqueries | 3 | 7 | `████░░░░░░` | In progress |
+| 06. Subqueries | 4 | 7 | `██████░░░░` | In progress |
 | 07. Advanced String Functions / Regex / Clause | 0 | 7 | `░░░░░░░░░░` | Not started |
 
 **By difficulty**
@@ -73,10 +73,10 @@ Every problem includes:
 | Difficulty | Solved | Total |
 |:---|:---:|:---:|
 | Easy | 26 | 32 |
-| Medium | 13 | 17 |
+| Medium | 14 | 17 |
 | Hard | 0 | 1 |
 
-**Next problem:** 1321. Restaurant Growth
+**Next problem:** 602. Friend Requests II: Who Has the Most Friends
 
 ---
 
@@ -123,6 +123,7 @@ Every problem includes:
 | 37 | 1978. Employees Whose Manager Left the Company | Easy | Subqueries | [View](./Day37/day37.md) |
 | 38 | 626. Exchange Seats | Medium | Subqueries | [View](./Day38/day38.md) |
 | 39 | 1341. Movie Rating | Medium | Subqueries | [View](./Day39/day39.md) |
+| 40 | 1321. Restaurant Growth | Medium | Subqueries | [View](./Day40/day40.md) |
 
 ---
 
@@ -144,6 +145,8 @@ Every problem includes:
 | Counting unique values | [2356](./Day23/day23.md), [1141](./Day24/day24.md), [1045](./Day29/day29.md) |
 | Top row with an alphabetical tie-break | [1341](./Day39/day39.md) |
 | Two answers in one column | [1341](./Day39/day39.md) |
+| Moving average over a sliding window | [1321](./Day40/day40.md) |
+| Daily totals first, then a window on top (CTE) | [1321](./Day40/day40.md) |
 
 ---
 
@@ -199,7 +202,7 @@ Every problem includes:
 - [x] 1978. Employees Whose Manager Left the Company
 - [x] 626. Exchange Seats
 - [x] 1341. Movie Rating
-- [ ] 1321. Restaurant Growth
+- [x] 1321. Restaurant Growth
 - [ ] 602. Friend Requests II: Who Has the Most Friends
 - [ ] 585. Investments in 2016
 - [ ] 185. Department Top Three Salaries
@@ -243,8 +246,6 @@ LeetCode-SQL-50-Solutions/
 |-- Day2/
 |   |-- day2.md
 |-- ...
-|-- Day34/
-|   |-- day34.md
 |-- Day35/
 |   |-- day35.md
 |-- Day36/
@@ -254,7 +255,9 @@ LeetCode-SQL-50-Solutions/
 |-- Day38/
 |   |-- day38.md
 |-- Day39/
-    |-- day39.md
+|   |-- day39.md
+|-- Day40/
+    |-- day40.md
 ```
 
 ---
@@ -267,7 +270,7 @@ LeetCode-SQL-50-Solutions/
 | `JOIN` (inner, left) | Basic Joins, Subqueries |
 | Self join | Basic Joins, Advanced Select and Joins |
 | `GROUP BY` with `COUNT`, `SUM`, `AVG`, `MAX` | Basic Aggregate Functions, Sorting and Grouping, Advanced Select and Joins, Subqueries |
-| `ROUND` | Basic Aggregate Functions, Advanced Select and Joins |
+| `ROUND` | Basic Aggregate Functions, Advanced Select and Joins, Subqueries |
 | `COUNT(DISTINCT ...)` | Sorting and Grouping |
 | `HAVING` (filtering after grouping) | Sorting and Grouping, Advanced Select and Joins |
 | `WHERE` vs `HAVING` (filter rows before grouping, filter groups after) | Sorting and Grouping, Subqueries |
@@ -279,21 +282,28 @@ LeetCode-SQL-50-Solutions/
 | `NULL` handling with aggregates | Sorting and Grouping |
 | Subqueries in `WHERE` with `IN` | Advanced Select and Joins |
 | Subqueries in `WHERE` with `NOT IN` (find missing values) | Subqueries |
+| Scalar subquery (`SELECT MIN(...)` used as a single value) | Subqueries |
 | Subqueries inside `CASE` (compare a row with a total) | Subqueries |
 | `CASE` (if-else inside a query) | Advanced Select and Joins, Subqueries |
+| `WITH ... AS` (CTE: name a query and build on it) | Subqueries |
 | Modulo `%` (odd or even check) | Subqueries |
 | `UNION` (stack two result sets) | Advanced Select and Joins |
 | `UNION ALL` with fixed labels (keep empty categories with `COUNT(*)` = 0) | Advanced Select and Joins |
 | `UNION ALL` with bracketed queries (each keeps its own `ORDER BY` and `LIMIT`) | Subqueries |
 | `BETWEEN` (inclusive range) | Advanced Select and Joins, Subqueries |
 | Half-open date range (`>= start AND < next start`) | Subqueries |
+| Date arithmetic (`date + INTERVAL 6 DAY`) | Subqueries |
 | Window function `SUM() OVER` (running total) | Advanced Select and Joins |
+| Window frame `ROWS BETWEEN 6 PRECEDING AND CURRENT ROW` (moving sum and average) | Subqueries |
+| Filter after a window function (outer `WHERE`, because `WHERE` runs before the window) | Subqueries |
 
 SQL logical execution order, used throughout the notes:
 
 ```text
 FROM / JOIN -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY -> LIMIT
 ```
+
+Window functions are calculated after `WHERE`, `GROUP BY` and `HAVING`, so any filter on their result has to live in an outer query.
 
 ---
 
